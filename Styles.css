@@ -1,0 +1,427 @@
+
+/* =========================================
+   CODING DIARIES - COMPLETE STYLESHEET
+   Color Theme: Burgundy, Sage Green & Lavender
+========================================= */
+
+
+/* ===== GENERAL PAGE SETTINGS ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #13000d;
+    min-height: 100%;
+}
+
+body {
+    max-width: 1050px;
+    min-height: calc(100vh - 70px);
+
+    margin: 35px auto;
+    padding: 40px;
+
+    background-color: rgb(62, 2, 38);
+    color: #f4e6f0;
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+
+    border: 1px solid rgba(144, 230, 145, 0.35);
+    border-radius: 24px;
+
+    box-shadow:
+        0 0 25px rgba(144, 230, 145, 0.10),
+        0 10px 35px rgba(0, 0, 0, 0.5);
+
+    transition: background-color 0.4s ease;
+}
+
+
+/* ===== MAIN TITLE ===== */
+
+h1 {
+    color: rgb(144, 230, 145);
+
+    font-size: 46px;
+    text-align: center;
+    letter-spacing: 3px;
+
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+
+    border-bottom: 2px solid rgba(144, 230, 145, 0.4);
+
+    text-shadow:
+        0 0 8px rgba(144, 230, 145, 0.6),
+        0 0 20px rgba(144, 230, 145, 0.3);
+
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+
+/* ===== TITLE GLOW ANIMATION ===== */
+
+@keyframes titleGlow {
+
+    from {
+        text-shadow: 0 0 8px rgba(144, 230, 145, 0.3);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(144, 230, 145, 0.9);
+    }
+
+}
+
+
+/* ===== SECTION HEADINGS ===== */
+
+h2 {
+    color: rgb(144, 230, 145);
+
+    font-size: 23px;
+
+    background-color: rgba(15, 0, 15, 0.3);
+
+    padding: 16px 20px;
+
+    border-left: 4px solid rgb(144, 230, 145);
+    border-radius: 8px;
+}
+
+h3, h4 {
+    color: #e9a7ff;
+
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+h4 {
+    font-size: 19px;
+}
+
+
+/* ===== PARAGRAPHS ===== */
+
+p {
+    color: #e6d6e5;
+
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+
+/* ===== JAVASCRIPT MESSAGE AREAS ===== */
+
+#welcomeMessage,
+#funFact {
+    color: #bcaaff;
+
+    font-weight: bold;
+    min-height: 28px;
+
+    transition: 0.3s ease;
+}
+
+
+/* ===== ORDERED LISTS ===== */
+
+ol {
+    background-color: rgba(20, 0, 15, 0.35);
+
+    border: 1px solid rgba(144, 230, 145, 0.2);
+    border-radius: 12px;
+
+    padding: 20px 25px 20px 45px;
+}
+
+ol li {
+    color: rgb(144, 230, 145);
+
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+/* ===== PROGRAMMING LANGUAGE CARDS ===== */
+/* Applies when your HTML list uses class="language-grid" */
+
+.language-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+
+    gap: 18px;
+
+    padding: 0;
+    list-style: none;
+
+    counter-reset: language;
+}
+
+.language-grid li {
+    counter-increment: language;
+
+    background: linear-gradient(
+        145deg,
+        rgba(80, 20, 65, 0.9),
+        rgba(27, 5, 30, 0.9)
+    );
+
+    border: 1px solid rgba(144, 230, 145, 0.3);
+    border-radius: 15px;
+
+    padding: 20px;
+
+    transition: 0.3s ease;
+}
+
+.language-grid li::before {
+    content: "LANGUAGE " counter(language);
+
+    display: block;
+
+    color: #e9a7ff;
+    font-size: 12px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.language-grid li strong {
+    color: rgb(144, 230, 145);
+    font-size: 19px;
+}
+
+.language-grid li p {
+    color: #e6d6e5;
+    font-size: 14px;
+    font-weight: normal;
+
+    margin-bottom: 0;
+}
+
+/* Language card hover effect */
+
+.language-grid li:hover {
+    transform: translateY(-6px);
+
+    border-color: rgb(144, 230, 145);
+
+    box-shadow:
+        0 5px 20px rgba(144, 230, 145, 0.2);
+}
+
+
+/* ===== GLOWING BUTTON - BUTTON 85 ===== */
+
+.button-85 {
+    padding: 0.8em 2em;
+
+    border: none;
+    outline: none;
+
+    color: white;
+    background: #111;
+
+    cursor: pointer;
+
+    position: relative;
+    z-index: 0;
+
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+
+    margin: 12px 8px 12px 0;
+
+    user-select: none;
+    -webkit-user-select: none;
+
+    touch-action: manipulation;
+
+    transition: transform 0.3s ease;
+}
+
+/* Colorful glowing border */
+
+.button-85::before {
+    content: "";
+
+    background: linear-gradient(
+        45deg,
+        #ff0000,
+        #ff7300,
+        #fffb00,
+        #48ff00,
+        #00ffd5,
+        #002bff,
+        #7a00ff,
+        #ff00c8,
+        #ff0000
+    );
+
+    position: absolute;
+
+    top: -2px;
+    left: -2px;
+
+    background-size: 400%;
+
+    z-index: -1;
+
+    filter: blur(5px);
+    -webkit-filter: blur(5px);
+
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+
+    animation: glowing-button-85 20s linear infinite;
+
+    transition: opacity 0.3s ease-in-out;
+
+    border-radius: 10px;
+}
+
+/* Glow animation */
+
+@keyframes glowing-button-85 {
+
+    0% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 400% 0;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+
+}
+
+/* Dark center of button */
+
+.button-85::after {
+    z-index: -1;
+
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background: #222;
+
+    left: 0;
+    top: 0;
+
+    border-radius: 10px;
+}
+
+/* Button hover effect */
+
+.button-85:hover {
+    transform: translateY(-3px);
+}
+
+.button-85:active {
+    transform: scale(0.96);
+}
+
+
+/* ===== OTHER BUTTONS ===== */
+
+button:not(.button-85) {
+    background-color: #24101f;
+    color: white;
+
+    border: 1px solid rgb(144, 230, 145);
+    border-radius: 10px;
+
+    padding: 12px 20px;
+    margin: 8px 5px 8px 0;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+button:not(.button-85):hover {
+    background-color: #51213e;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 12px rgba(144, 230, 145, 0.4);
+}
+
+
+/* ===== KEYBOARD ACCESSIBILITY ===== */
+
+button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+/* ===== MOBILE SCREEN SUPPORT ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        width: calc(100% - 20px);
+
+        margin: 10px auto;
+        padding: 20px;
+
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .language-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ===== REDUCED MOTION ACCESSIBILITY ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
